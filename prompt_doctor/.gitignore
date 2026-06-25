@@ -1,0 +1,18 @@
+# Environment variables
+
+.env
+
+# Python cache
+
+**pycache**/
+**/**pycache**/
+*.pyc
+*.pyo
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
